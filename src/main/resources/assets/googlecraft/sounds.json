@@ -1,0 +1,11 @@
+{
+  "music.gemini_boss": {
+    "subtitle": "Gemini 戦闘BGM",
+    "sounds": [
+      {
+        "name": "googlecraft:music/gemini_boss_theme",
+        "stream": true
+      }
+    ]
+  }
+}

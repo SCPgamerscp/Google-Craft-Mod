@@ -1,0 +1,100 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.spam_slime",
+        "texture_width": 128,
+        "texture_height": 128,
+        "visible_bounds_width": 4,
+        "visible_bounds_height": 4,
+        "visible_bounds_offset": [
+          0,
+          1.5,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": []
+        },
+        {
+          "name": "envelope",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                0,
+                -6
+              ],
+              "size": [
+                16,
+                10,
+                12
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -6,
+                8,
+                -4
+              ],
+              "size": [
+                12,
+                3,
+                8
+              ],
+              "uv": [
+                57,
+                0
+              ]
+            }
+          ],
+          "parent": "root"
+        },
+        {
+          "name": "flap",
+          "pivot": [
+            0,
+            10,
+            6
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                10,
+                -6
+              ],
+              "size": [
+                16,
+                2,
+                12
+              ],
+              "uv": [
+                0,
+                23
+              ]
+            }
+          ],
+          "parent": "envelope"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "googlecraft:block/notebooklm_table_top",
+    "bottom": "googlecraft:block/notebooklm_table",
+    "side": "googlecraft:block/notebooklm_table"
+  }
+}

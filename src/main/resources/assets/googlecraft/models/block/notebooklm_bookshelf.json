@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "googlecraft:block/notebooklm_bookshelf_top",
+    "side": "googlecraft:block/notebooklm_bookshelf"
+  }
+}

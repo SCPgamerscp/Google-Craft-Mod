@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "SWS",
+    " A "
+  ],
+  "key": {
+    "A": {
+      "item": "minecraft:amethyst_shard"
+    },
+    "S": {
+      "item": "minecraft:sponge"
+    },
+    "W": {
+      "item": "googlecraft:google_wallet"
+    }
+  },
+  "result": {
+    "item": "googlecraft:magic_eraser",
+    "count": 1
+  }
+}

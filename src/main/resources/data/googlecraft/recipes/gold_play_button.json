@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GWG",
+    "WSW",
+    "GNG"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_block"
+    },
+    "W": {
+      "item": "googlecraft:google_wallet"
+    },
+    "S": {
+      "item": "googlecraft:silver_play_button"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    }
+  },
+  "result": {
+    "item": "googlecraft:gold_play_button",
+    "count": 1
+  }
+}

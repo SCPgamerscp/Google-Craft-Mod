@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "DBD",
+    "BWB",
+    "DBD"
+  ],
+  "key": {
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "B": {
+      "item": "minecraft:bookshelf"
+    },
+    "W": {
+      "item": "googlecraft:google_wallet"
+    }
+  },
+  "result": {
+    "item": "googlecraft:notebooklm_bookshelf",
+    "count": 1
+  }
+}

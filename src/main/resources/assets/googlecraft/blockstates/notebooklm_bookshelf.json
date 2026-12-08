@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "googlecraft:block/notebooklm_bookshelf"
+    }
+  }
+}

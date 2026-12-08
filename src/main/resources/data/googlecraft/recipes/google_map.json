@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "CWP",
+    "PPP"
+  ],
+  "key": {
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "C": {
+      "item": "minecraft:compass"
+    },
+    "W": {
+      "item": "googlecraft:google_wallet"
+    }
+  },
+  "result": {
+    "item": "googlecraft:google_map",
+    "count": 1
+  }
+}

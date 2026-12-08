@@ -1,0 +1,180 @@
+{
+  "format_version": "1.12.0",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "identifier": "geometry.lucky_cube",
+        "texture_width": 128,
+        "texture_height": 128,
+        "visible_bounds_width": 4,
+        "visible_bounds_height": 4,
+        "visible_bounds_offset": [
+          0,
+          1.5,
+          0
+        ]
+      },
+      "bones": [
+        {
+          "name": "root",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "cubes": []
+        },
+        {
+          "name": "cube_main",
+          "pivot": [
+            0,
+            14,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -6,
+                14,
+                -6
+              ],
+              "size": [
+                6,
+                6,
+                12
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                0,
+                14,
+                -6
+              ],
+              "size": [
+                6,
+                6,
+                12
+              ],
+              "uv": [
+                37,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -6,
+                8,
+                -6
+              ],
+              "size": [
+                6,
+                6,
+                12
+              ],
+              "uv": [
+                74,
+                0
+              ]
+            },
+            {
+              "origin": [
+                0,
+                8,
+                -6
+              ],
+              "size": [
+                6,
+                6,
+                12
+              ],
+              "uv": [
+                0,
+                19
+              ]
+            }
+          ],
+          "parent": "root"
+        },
+        {
+          "name": "orbit",
+          "pivot": [
+            0,
+            14,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                10,
+                13,
+                -1.5
+              ],
+              "size": [
+                3,
+                3,
+                3
+              ],
+              "uv": [
+                37,
+                19
+              ]
+            },
+            {
+              "origin": [
+                -13,
+                13,
+                -1.5
+              ],
+              "size": [
+                3,
+                3,
+                3
+              ],
+              "uv": [
+                50,
+                19
+              ]
+            },
+            {
+              "origin": [
+                -1.5,
+                13,
+                10
+              ],
+              "size": [
+                3,
+                3,
+                3
+              ],
+              "uv": [
+                63,
+                19
+              ]
+            },
+            {
+              "origin": [
+                -1.5,
+                13,
+                -13
+              ],
+              "size": [
+                3,
+                3,
+                3
+              ],
+              "uv": [
+                76,
+                19
+              ]
+            }
+          ],
+          "parent": "root"
+        }
+      ]
+    }
+  ]
+}
