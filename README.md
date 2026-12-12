@@ -26,7 +26,13 @@ A **Minecraft Forge 1.20.1** mod themed around Google services, featuring endgam
 - **Silver & Gold Play Button Shields (`silver_play_button`, `gold_play_button`)**: Custom 3D-modeled YouTube Creator Award shields with blocking poses.
   - **Silver Shield**: Restores `10 HP` every 5 seconds while held.
   - **Gold Shield**: Restores `100 HP` every 1 second while held and grants `+1 Google Wallet` every 2 minutes.
-- **Google Pixel (`google_pixel`)**: Portable shop GUI offering **51 items** (food, potions, combat gear, rare drops, building materials) purchasable with Emeralds or Google Wallets.
+- **Google Pixel (`google_pixel`)**: Portable shop GUI offering **54 items** (food, potions, combat gear, rare drops, building materials) purchasable with Emeralds or Google Wallets.
+
+### Custom Potion & Buff (Works on Both Players & Mobs)
+- **Potion of Attack Multiplier (`googlecraft:attack_multiplier`)**: Multiplies all outgoing attack damage — including **melee, bows, crossbows, tridents, magic, and attacker-owned explosions** (excluding self-damage; supports Splash, Lingering, and Tipped Arrows).
+  - **Lv1**: `2x` / **Lv2**: `4x` / **Lv3**: `8x` (scales as `2^level` for higher command-applied levels with a safe overflow cap).
+  - **Brewing Recipes**: `Potion of Strength` + `Google Wallet` -> Lv1 (3:00), `+ Glowstone Dust` -> Lv2 (3:00), `+ Google Wallet` -> Lv3 (3:00). Adding `Redstone` extends each level to 8:00.
+  - **Google Pixel Shop**: Available for `1` / `2` / `4` Google Wallets (Lv1 / Lv2 / Lv3).
 
 ### Custom Debuffs (Works on Both Players & Mobs)
 - **Rewind (`googlecraft:rewind`)**: Periodically rewinds position and health back ~3 seconds.

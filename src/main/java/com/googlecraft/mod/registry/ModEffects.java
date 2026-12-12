@@ -1,6 +1,7 @@
 package com.googlecraft.mod.registry;
 
 import com.googlecraft.mod.GoogleCraftMod;
+import com.googlecraft.mod.effect.AttackMultiplierEffect;
 import com.googlecraft.mod.effect.SimpleDebuffEffect;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.effect.MobEffectCategory;
@@ -26,5 +27,8 @@ public class ModEffects {
     );
     public static final RegistryObject<MobEffect> TIME_PAUSE = MOB_EFFECTS.register(
             "time_pause", () -> new SimpleDebuffEffect(MobEffectCategory.HARMFUL, 0x24C1E0)
+    );
+    public static final RegistryObject<MobEffect> ATTACK_MULTIPLIER = MOB_EFFECTS.register(
+            "attack_multiplier", AttackMultiplierEffect::new
     );
 }

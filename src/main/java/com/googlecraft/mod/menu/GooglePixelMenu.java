@@ -2,6 +2,7 @@ package com.googlecraft.mod.menu;
 
 import com.googlecraft.mod.registry.ModItems;
 import com.googlecraft.mod.registry.ModMenus;
+import com.googlecraft.mod.registry.ModPotions;
 import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
@@ -28,8 +29,12 @@ public class GooglePixelMenu extends AbstractContainerMenu {
     }
 
     private static Supplier<ItemStack> potion(Item base, Potion type, int count) {
+        return potion(base, () -> type, count);
+    }
+
+    private static Supplier<ItemStack> potion(Item base, Supplier<? extends Potion> typeSupplier, int count) {
         return () -> {
-            ItemStack s = PotionUtils.setPotion(new ItemStack(base), type);
+            ItemStack s = PotionUtils.setPotion(new ItemStack(base), typeSupplier.get());
             s.setCount(count);
             return s;
         };
@@ -57,6 +62,9 @@ public class GooglePixelMenu extends AbstractContainerMenu {
             new ShopOffer("耐火のポーション(8分) x3", potion(Items.POTION, Potions.LONG_FIRE_RESISTANCE, 3), 5, false),
             new ShopOffer("暗視のポーション(8分) x3", potion(Items.POTION, Potions.LONG_NIGHT_VISION, 3), 4, false),
             new ShopOffer("俊敏のポーション(8分) x3", potion(Items.POTION, Potions.LONG_SWIFTNESS, 3), 4, false),
+            new ShopOffer("攻撃力倍化ポーションI x1", potion(Items.POTION, ModPotions.ATTACK_MULTIPLIER, 1), 1, true),
+            new ShopOffer("攻撃力倍化ポーションII x1", potion(Items.POTION, ModPotions.ATTACK_MULTIPLIER_2, 1), 2, true),
+            new ShopOffer("攻撃力倍化ポーションIII x1", potion(Items.POTION, ModPotions.ATTACK_MULTIPLIER_3, 1), 4, true),
             new ShopOffer("不死のトーテム x1", simple(Items.TOTEM_OF_UNDYING, 1), 1, true),
             new ShopOffer("トライデント x1", simple(Items.TRIDENT, 1), 1, true),
             new ShopOffer("エリトラ x1", simple(Items.ELYTRA, 1), 2, true),

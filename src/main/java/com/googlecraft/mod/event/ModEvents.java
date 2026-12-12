@@ -1,6 +1,7 @@
 package com.googlecraft.mod.event;
 
 import com.googlecraft.mod.GoogleCraftMod;
+import com.googlecraft.mod.effect.AttackMultiplierEffect;
 import com.googlecraft.mod.entity.ColorfulKnifeEntity;
 import com.googlecraft.mod.entity.GeminiBossEntity;
 import com.googlecraft.mod.entity.GeminiSparkBeamEntity;
@@ -32,6 +33,7 @@ import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.event.entity.living.LivingAttackEvent;
 import net.minecraftforge.event.entity.living.LivingDeathEvent;
 import net.minecraftforge.event.entity.living.LivingEvent;
+import net.minecraftforge.event.entity.living.LivingHurtEvent;
 import net.minecraftforge.event.entity.player.ArrowLooseEvent;
 import net.minecraftforge.event.entity.player.AttackEntityEvent;
 import net.minecraftforge.event.entity.player.PlayerEvent;
@@ -296,6 +298,32 @@ public class ModEvents {
                 }
             }
         }
+    }
+
+    /**
+     * 攻撃力倍化バフ: 攻撃者（プレイヤー／モブ問わず）の近接・弓/投射物・魔法・爆発など全攻撃ダメージを 2^level 倍する（自傷は除外）。
+     */
+    @SubscribeEvent
+    public static void onLivingHurt(LivingHurtEvent event) {
+        LivingEntity target = event.getEntity();
+        if (target.level().isClientSide) return;
+
+        float amount = event.getAmount();
+        if (amount <= 0.0F) return;
+
+        Entity attackerEntity = event.getSource().getEntity();
+        if (!(attackerEntity instanceof LivingEntity attacker)) return;
+        if (attacker == target) return;
+
+        MobEffectInstance effect = attacker.getEffect(ModEffects.ATTACK_MULTIPLIER.get());
+        if (effect == null) return;
+
+        float multiplier = AttackMultiplierEffect.getMultiplier(effect.getAmplifier());
+        float boosted = amount * multiplier;
+        if (!Float.isFinite(boosted) || boosted > 1.0e30F) {
+            boosted = 1.0e30F;
+        }
+        event.setAmount(boosted);
     }
 
     @SubscribeEvent
