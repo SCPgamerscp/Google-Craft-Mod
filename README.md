@@ -30,7 +30,7 @@ A **Minecraft Forge 1.20.1** mod themed around Google services, featuring endgam
 
 ### Custom Potion & Buff (Works on Both Players & Mobs)
 - **Potion of Attack Multiplier (`googlecraft:attack_multiplier`)**: Multiplies all outgoing attack damage — including **melee, bows, crossbows, tridents, magic, and attacker-owned explosions** (excluding self-damage; supports Splash, Lingering, and Tipped Arrows).
-  - **Lv1**: `2x` / **Lv2**: `4x` / **Lv3**: `8x` (scales as `2^level` for higher command-applied levels with a safe overflow cap).
+  - **Lv1**: `2x` / **Lv2**: `4x` / **Lv3**: `8x` (scales as `2^level` for higher command-applied levels; only the final damage safety bound remains).
   - **Brewing Recipes**: `Potion of Strength` + `Google Wallet` -> Lv1 (3:00), `+ Glowstone Dust` -> Lv2 (3:00), `+ Google Wallet` -> Lv3 (3:00). Adding `Redstone` extends each level to 8:00.
   - **Google Pixel Shop**: Available for `1` / `2` / `4` Google Wallets (Lv1 / Lv2 / Lv3).
 
