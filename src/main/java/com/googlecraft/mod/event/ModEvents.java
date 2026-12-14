@@ -318,12 +318,7 @@ public class ModEvents {
         MobEffectInstance effect = attacker.getEffect(ModEffects.ATTACK_MULTIPLIER.get());
         if (effect == null) return;
 
-        float multiplier = AttackMultiplierEffect.getMultiplier(effect.getAmplifier());
-        float boosted = amount * multiplier;
-        if (!Float.isFinite(boosted) || boosted > 1.0e30F) {
-            boosted = 1.0e30F;
-        }
-        event.setAmount(boosted);
+        event.setAmount(AttackMultiplierEffect.scaleDamage(amount, effect.getAmplifier()));
     }
 
     @SubscribeEvent
